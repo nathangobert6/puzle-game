@@ -1,0 +1,30 @@
+{
+  "appId": "com.pulzegame.app",
+  "appName": "PULZE",
+  "webDir": "dist",
+  "backgroundColor": "#09090B",
+  "zoomEnabled": false,
+  "android": {
+    "backgroundColor": "#09090B",
+    "zoomEnabled": false,
+    "initialFocus": true
+  },
+  "ios": {
+    "backgroundColor": "#09090B",
+    "zoomEnabled": false,
+    "scrollEnabled": false,
+    "contentInset": "never"
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 450,
+      "launchFadeOutDuration": 150,
+      "showSpinner": false,
+      "backgroundColor": "#09090B"
+    },
+    "StatusBar": {
+      "style": "LIGHT",
+      "backgroundColor": "#09090B"
+    }
+  }
+}
